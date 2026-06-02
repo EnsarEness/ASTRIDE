@@ -22,5 +22,5 @@ export const APP_NAV: NavItem[] = [
   { href: "/profile", label: "You", icon: User },
 ];
 
-export const APP_NAME = "Runad";
-export const APP_TAGLINE = "Proof of Active Lifestyle";
+export const APP_NAME = "ASTRIDE";
+export const APP_TAGLINE = "Activity Proof for Runners";

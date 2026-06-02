@@ -1,11 +1,11 @@
 {
-  "name": "RUNAD — Proof of Active Lifestyle",
-  "short_name": "RUNAD",
-  "description": "Social running protocol on Monad. Earn city NFT badges, join challenges, and build onchain reputation.",
+  "name": "ASTRIDE — Activity Proof for Runners",
+  "short_name": "ASTRIDE",
+  "description": "Activity proof and community rewards for runners on Stellar.",
   "start_url": "/dashboard",
   "display": "standalone",
   "background_color": "#000000",
-  "theme_color": "#a855f7",
+  "theme_color": "#4f46e5",
   "orientation": "portrait",
   "icons": [
     {

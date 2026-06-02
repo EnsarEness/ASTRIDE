@@ -23,7 +23,7 @@ const outfit = Outfit({
 export const metadata: Metadata = {
   title: `${APP_NAME} — ${APP_TAGLINE}`,
   description:
-    "Social running protocol on Monad. Earn city NFT badges, join challenges, and build onchain reputation.",
+    "Activity proof and community rewards for runners on Stellar.",
   applicationName: APP_NAME,
   manifest: "/manifest.json",
   appleWebApp: {
